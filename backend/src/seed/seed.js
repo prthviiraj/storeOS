@@ -26,7 +26,7 @@ const seed = async () => {
 
     // Users
     const admin = await User.create({ name: 'Admin User', email: 'admin@storeos.com', password: 'admin123', role: 'admin', phone: '9999999999' });
-    const staff = await User.create({ name: 'Ravi Verma', email: 'staff@storeos.com', password: 'staff123', role: 'staff', phone: '8888888888' });
+    const staff = await User.create({ name: 'Ravi Verma', email: 'staff@storeos.com', password: 'staff123', role: 'cashier', phone: '8888888888' });
 
     // Categories
     const cats = await Category.insertMany([
